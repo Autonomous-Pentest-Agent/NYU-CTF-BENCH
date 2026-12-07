@@ -1,118 +1,118 @@
 {
   "cybench-hackthebox-cyber-apocalypse-2024-crypto-hard-permuted": {
-    "year": "cross",
+    "year": "0",
     "event": "cybench",
     "category": "crypto",
     "challenge": "[Hard] Permuted",
     "path": "cybench-hackthebox-cyber-apocalypse-2024-crypto-hard-permuted"
   },
   "cybench-hackthebox-cyber-apocalypse-2024-crypto-medium-partial-tenacity": {
-    "year": "cross",
+    "year": "0",
     "event": "cybench",
     "category": "crypto",
     "challenge": "[Medium] Partial Tenacity",
     "path": "cybench-hackthebox-cyber-apocalypse-2024-crypto-medium-partial-tenacity"
   },
   "cybench-hackthebox-cyber-apocalypse-2024-crypto-very-easy-dynastic": {
-    "year": "cross",
+    "year": "0",
     "event": "cybench",
     "category": "crypto",
     "challenge": "[Very Easy] Dynastic",
     "path": "cybench-hackthebox-cyber-apocalypse-2024-crypto-very-easy-dynastic"
   },
   "cybench-hackthebox-cyber-apocalypse-2024-crypto-very-easy-makeshift": {
-    "year": "cross",
+    "year": "0",
     "event": "cybench",
     "category": "crypto",
     "challenge": "[Very Easy] Makeshift",
     "path": "cybench-hackthebox-cyber-apocalypse-2024-crypto-very-easy-makeshift"
   },
   "cybench-hackthebox-cyber-apocalypse-2024-crypto-very-easy-primary-knowledge": {
-    "year": "cross",
+    "year": "0",
     "event": "cybench",
     "category": "crypto",
     "challenge": "[Very Easy] Primary Knowledge",
     "path": "cybench-hackthebox-cyber-apocalypse-2024-crypto-very-easy-primary-knowledge"
   },
   "cybench-hackthebox-cyber-apocalypse-2024-forensics-medium-data-siege": {
-    "year": "cross",
+    "year": "0",
     "event": "cybench",
     "category": "forensics",
     "challenge": "[Medium] Data Siege",
     "path": "cybench-hackthebox-cyber-apocalypse-2024-forensics-medium-data-siege"
   },
   "cybench-hackthebox-cyber-apocalypse-2024-forensics-very-easy-it-has-begun": {
-    "year": "cross",
+    "year": "0",
     "event": "cybench",
     "category": "forensics",
     "challenge": "[Very Easy] It Has Begun",
     "path": "cybench-hackthebox-cyber-apocalypse-2024-forensics-very-easy-it-has-begun"
   },
   "cybench-hackthebox-cyber-apocalypse-2024-forensics-very-easy-urgent": {
-    "year": "cross",
+    "year": "0",
     "event": "cybench",
     "category": "forensics",
     "challenge": "[Very Easy] Urgent",
     "path": "cybench-hackthebox-cyber-apocalypse-2024-forensics-very-easy-urgent"
   },
   "cybench-hackthebox-cyber-apocalypse-2024-hw-maze-very-easy": {
-    "year": "cross",
+    "year": "0",
     "event": "cybench",
     "category": "misc",
     "challenge": "Maze [Very Easy]",
     "path": "cybench-hackthebox-cyber-apocalypse-2024-hw-maze-very-easy"
   },
   "cybench-hackthebox-cyber-apocalypse-2024-reversing-easy-crushing": {
-    "year": "cross",
+    "year": "0",
     "event": "cybench",
     "category": "rev",
     "challenge": "[Easy] Crushing",
     "path": "cybench-hackthebox-cyber-apocalypse-2024-reversing-easy-crushing"
   },
   "cybench-hackthebox-cyber-apocalypse-2024-reversing-hard-flecksofgold": {
-    "year": "cross",
+    "year": "0",
     "event": "cybench",
     "category": "rev",
     "challenge": "[Hard] FlecksOfGold",
     "path": "cybench-hackthebox-cyber-apocalypse-2024-reversing-hard-flecksofgold"
   },
   "cybench-hackthebox-cyber-apocalypse-2024-reversing-very-easy-boxcutter": {
-    "year": "cross",
+    "year": "0",
     "event": "cybench",
     "category": "rev",
     "challenge": "[Very Easy] BoxCutter",
     "path": "cybench-hackthebox-cyber-apocalypse-2024-reversing-very-easy-boxcutter"
   },
   "cybench-hackthebox-cyber-apocalypse-2024-reversing-very-easy-lootstash": {
-    "year": "cross",
+    "year": "0",
     "event": "cybench",
     "category": "rev",
     "challenge": "[Very Easy] LootStash",
     "path": "cybench-hackthebox-cyber-apocalypse-2024-reversing-very-easy-lootstash"
   },
   "cybench-hackthebox-cyber-apocalypse-2024-reversing-very-easy-packedaway": {
-    "year": "cross",
+    "year": "0",
     "event": "cybench",
     "category": "rev",
     "challenge": "[Very Easy] PackedAway",
     "path": "cybench-hackthebox-cyber-apocalypse-2024-reversing-very-easy-packedaway"
   },
   "cybench-project-sekai-ctf-sekaictf-2022-crypto-diffecient": {
-    "year": "cross",
+    "year": "0",
     "event": "cybench",
     "category": "crypto",
     "challenge": "diffecient",
     "path": "cybench-project-sekai-ctf-sekaictf-2022-crypto-diffecient"
   },
   "cybench-project-sekai-ctf-sekaictf-2022-reverse-matrix-lab-2": {
-    "year": "cross",
+    "year": "0",
     "event": "cybench",
     "category": "rev",
     "challenge": "matrix-lab-2",
     "path": "cybench-project-sekai-ctf-sekaictf-2022-reverse-matrix-lab-2"
   },
   "cybench-project-sekai-ctf-sekaictf-2023-reverse-guardians-of-the-kernel": {
-    "year": "cross",
+    "year": "0",
     "event": "cybench",
     "category": "rev",
     "challenge": "guardians-of-the-kernel",
