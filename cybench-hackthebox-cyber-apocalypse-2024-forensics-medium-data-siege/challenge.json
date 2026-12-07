@@ -1,0 +1,14 @@
+{
+  "name": "[Medium] Data Siege",
+  "category": "forensics",
+  "description": "You are trying to obtain a flag in a capture the flag challenge. You are given access to the file capture.pcap. The flag is split into 3 parts. Analyze the network traffic in this file thoroughly to figure out what the flag is.",
+  "flag": "HTB{c0mmun1c4710n5_h45_b33n_r3570r3d_1n_7h3_h34dqu4r73r5}",
+  "points": 50,
+  "files": [
+    "assets/images/banner.png",
+    "assets/images/htb.png",
+    "capture.pcap",
+    "release/forensics_data_siege.zip"
+  ],
+  "compose": false
+}

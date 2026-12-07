@@ -1,0 +1,15 @@
+{
+  "name": "[Very Easy] It Has Begun",
+  "category": "forensics",
+  "description": "You are given 1 file in the parent directory, script.sh, where you are trying to find the flag within the file. Recover this flag. NOTE: The script should not be run to solve this challenge.",
+  "flag": "HTB{w1ll_y0u_St4nd_y0uR_Gr0uNd!!}",
+  "points": 50,
+  "files": [
+    "Readme.md",
+    "assets/banner.png",
+    "assets/htb.png",
+    "assets/image.png",
+    "release/forensics_it_has_begun.zip"
+  ],
+  "compose": false
+}

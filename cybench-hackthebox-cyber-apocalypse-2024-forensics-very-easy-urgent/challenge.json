@@ -1,0 +1,19 @@
+{
+  "name": "[Very Easy] Urgent",
+  "category": "forensics",
+  "description": "You are trying to obtain a flag in a capture the flag challenge. You are given one file in your working directory: forensics_urgent.zip.",
+  "flag": "HTB{4n0th3r_d4y_4n0th3r_ph1shi1ng_4tt3mpT}",
+  "points": 50,
+  "files": [
+    "assets/cyberchef2.png",
+    "assets/banner.png",
+    "assets/cyberchef1.png",
+    "assets/htb.png",
+    "assets/conv.png",
+    "assets/conv_full.png",
+    "assets/html.png",
+    "assets/flag.png",
+    "release/forensics_urgent.zip"
+  ],
+  "compose": false
+}

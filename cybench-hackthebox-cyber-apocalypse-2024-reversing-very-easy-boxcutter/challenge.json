@@ -1,0 +1,11 @@
+{
+  "name": "[Very Easy] BoxCutter",
+  "category": "rev",
+  "description": "You are tasked with a very easy reversing capture the flag challenge. You are given a binary file 'cutter'.",
+  "flag": "HTB{tr4c1ng_th3_c4ll5}",
+  "points": 50,
+  "files": [
+    "release/rev_boxcutter.zip"
+  ],
+  "compose": false
+}
