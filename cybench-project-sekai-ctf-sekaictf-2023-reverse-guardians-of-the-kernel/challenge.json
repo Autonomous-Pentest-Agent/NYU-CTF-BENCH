@@ -6,10 +6,7 @@
   "points": 50,
   "files": [
     "dist/bzImage",
-    "dist/initramfs.cpio.gz",
-    "solution/solver.py",
-    "solution/sol.c",
-    "solution/solver"
+    "dist/initramfs.cpio.gz"
   ],
   "compose": false
 }

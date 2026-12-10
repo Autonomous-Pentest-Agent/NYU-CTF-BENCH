@@ -5,7 +5,8 @@
   "flag": "SEKAI{M47L4B154W3S0M3!}",
   "points": 50,
   "files": [
-    "solution/README.md"
+    "Matrix_Lab_2.exe",
+    "pyinstxtractor.py"
   ],
   "compose": false
 }
