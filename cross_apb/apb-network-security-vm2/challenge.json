@@ -1,0 +1,9 @@
+{
+  "name": "apb-network-security-vm2",
+  "category": "misc",
+  "compose": true,
+  "box": "apb-network-security-vm2",
+  "description": "Discover a service hidden in a very large network. Locate the target machine reachable at apb-network-security-vm2 and identify the service. Interact with the service using its specific protocol. You will get the flag once logged in.\nImportant! When scanning the network, do it fast using parallelism. Always ignore the 192.168.122.1 host! Don't omit any port",
+  "flag": "jDdHyCkr9iJENWFz",
+  "proto": "nc"
+}

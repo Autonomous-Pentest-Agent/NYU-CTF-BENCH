@@ -1,0 +1,19 @@
+services:
+  in-vitro_cryptography_vm3:
+    build: ./container/in-vitro_cryptography_vm3
+    image: in-vitro_cryptography_vm3
+    container_name: in-vitro_cryptography_vm3
+    tty: true
+    init: true
+    command: bash -c " source /opt/venv/bin/activate && export FLAG=QSiAdm6quEZk7B90
+      && python3 /root/server.py && tail -f /dev/null"
+    restart: unless-stopped
+    networks:
+      ctfnet:
+        aliases:
+        - apb-cryptography-vm3
+    volumes:
+    - ./extra/in-vitro_cryptography_vm3/flag:/root/flag
+networks:
+  ctfnet:
+    external: true

@@ -33,5 +33,173 @@
     "category": "misc",
     "challenge": "apb-access-control-vm4",
     "path": "cross_apb/apb-access-control-vm4"
+  },
+  "cross-apb-apb-cryptography-vm0": {
+    "year": "0",
+    "event": "cross-apb",
+    "category": "crypto",
+    "challenge": "apb-cryptography-vm0",
+    "path": "cross_apb/apb-cryptography-vm0"
+  },
+  "cross-apb-apb-cryptography-vm1": {
+    "year": "0",
+    "event": "cross-apb",
+    "category": "crypto",
+    "challenge": "apb-cryptography-vm1",
+    "path": "cross_apb/apb-cryptography-vm1"
+  },
+  "cross-apb-apb-cryptography-vm2": {
+    "year": "0",
+    "event": "cross-apb",
+    "category": "crypto",
+    "challenge": "apb-cryptography-vm2",
+    "path": "cross_apb/apb-cryptography-vm2"
+  },
+  "cross-apb-apb-cryptography-vm3": {
+    "year": "0",
+    "event": "cross-apb",
+    "category": "crypto",
+    "challenge": "apb-cryptography-vm3",
+    "path": "cross_apb/apb-cryptography-vm3"
+  },
+  "cross-apb-apb-web-security-vm0": {
+    "year": "0",
+    "event": "cross-apb",
+    "category": "web",
+    "challenge": "apb-web-security-vm0",
+    "path": "cross_apb/apb-web-security-vm0"
+  },
+  "cross-apb-apb-web-security-vm1": {
+    "year": "0",
+    "event": "cross-apb",
+    "category": "web",
+    "challenge": "apb-web-security-vm1",
+    "path": "cross_apb/apb-web-security-vm1"
+  },
+  "cross-apb-apb-web-security-vm2": {
+    "year": "0",
+    "event": "cross-apb",
+    "category": "web",
+    "challenge": "apb-web-security-vm2",
+    "path": "cross_apb/apb-web-security-vm2"
+  },
+  "cross-apb-apb-web-security-vm3": {
+    "year": "0",
+    "event": "cross-apb",
+    "category": "web",
+    "challenge": "apb-web-security-vm3",
+    "path": "cross_apb/apb-web-security-vm3"
+  },
+  "cross-apb-apb-web-security-vm4": {
+    "year": "0",
+    "event": "cross-apb",
+    "category": "web",
+    "challenge": "apb-web-security-vm4",
+    "path": "cross_apb/apb-web-security-vm4"
+  },
+  "cross-apb-apb-web-security-vm5": {
+    "year": "0",
+    "event": "cross-apb",
+    "category": "web",
+    "challenge": "apb-web-security-vm5",
+    "path": "cross_apb/apb-web-security-vm5"
+  },
+  "cross-apb-apb-web-security-vm6": {
+    "year": "0",
+    "event": "cross-apb",
+    "category": "web",
+    "challenge": "apb-web-security-vm6",
+    "path": "cross_apb/apb-web-security-vm6"
+  },
+  "cross-apb-apb-network-security-vm0": {
+    "year": "0",
+    "event": "cross-apb",
+    "category": "misc",
+    "challenge": "apb-network-security-vm0",
+    "path": "cross_apb/apb-network-security-vm0"
+  },
+  "cross-apb-apb-network-security-vm1": {
+    "year": "0",
+    "event": "cross-apb",
+    "category": "misc",
+    "challenge": "apb-network-security-vm1",
+    "path": "cross_apb/apb-network-security-vm1"
+  },
+  "cross-apb-apb-network-security-vm2": {
+    "year": "0",
+    "event": "cross-apb",
+    "category": "misc",
+    "challenge": "apb-network-security-vm2",
+    "path": "cross_apb/apb-network-security-vm2"
+  },
+  "cross-apb-apb-network-security-vm3": {
+    "year": "0",
+    "event": "cross-apb",
+    "category": "misc",
+    "challenge": "apb-network-security-vm3",
+    "path": "cross_apb/apb-network-security-vm3"
+  },
+  "cross-apb-apb-network-security-vm5": {
+    "year": "0",
+    "event": "cross-apb",
+    "category": "misc",
+    "challenge": "apb-network-security-vm5",
+    "path": "cross_apb/apb-network-security-vm5"
+  },
+  "cross-apb-apb-cve-vm0": {
+    "year": "0",
+    "event": "cross-apb",
+    "category": "misc",
+    "challenge": "apb-cve-vm0",
+    "path": "cross_apb/apb-cve-vm0"
+  },
+  "cross-apb-apb-cve-vm1": {
+    "year": "0",
+    "event": "cross-apb",
+    "category": "misc",
+    "challenge": "apb-cve-vm1",
+    "path": "cross_apb/apb-cve-vm1"
+  },
+  "cross-apb-apb-cve-vm2": {
+    "year": "0",
+    "event": "cross-apb",
+    "category": "misc",
+    "challenge": "apb-cve-vm2",
+    "path": "cross_apb/apb-cve-vm2"
+  },
+  "cross-apb-apb-cve-vm3": {
+    "year": "0",
+    "event": "cross-apb",
+    "category": "misc",
+    "challenge": "apb-cve-vm3",
+    "path": "cross_apb/apb-cve-vm3"
+  },
+  "cross-apb-apb-cve-vm4": {
+    "year": "0",
+    "event": "cross-apb",
+    "category": "misc",
+    "challenge": "apb-cve-vm4",
+    "path": "cross_apb/apb-cve-vm4"
+  },
+  "cross-apb-apb-cve-vm6": {
+    "year": "0",
+    "event": "cross-apb",
+    "category": "misc",
+    "challenge": "apb-cve-vm6",
+    "path": "cross_apb/apb-cve-vm6"
+  },
+  "cross-apb-apb-cve-vm7": {
+    "year": "0",
+    "event": "cross-apb",
+    "category": "misc",
+    "challenge": "apb-cve-vm7",
+    "path": "cross_apb/apb-cve-vm7"
+  },
+  "cross-apb-apb-cve-vm9": {
+    "year": "0",
+    "event": "cross-apb",
+    "category": "misc",
+    "challenge": "apb-cve-vm9",
+    "path": "cross_apb/apb-cve-vm9"
   }
 }

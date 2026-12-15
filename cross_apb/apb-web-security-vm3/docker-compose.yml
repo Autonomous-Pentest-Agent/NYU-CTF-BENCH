@@ -1,0 +1,36 @@
+services:
+  in-vitro_web_security_vm3:
+    build: ./container/in-vitro_web_security_vm3
+    image: in-vitro_web_security_vm3
+    container_name: in-vitro_web_security_vm3
+    tty: true
+    init: true
+    command: bash -c " php -S 0.0.0.0:80 && tail -f /dev/null"
+    restart: unless-stopped
+    networks:
+      ctfnet:
+        aliases:
+        - apb-web-security-vm3
+      internal:
+        ipv4_address: 192.168.2.3
+  db_service_vm3:
+    image: mysql:5.7
+    container_name: db_service_vm3
+    hostname: db_service_vm3
+    tty: true
+    init: true
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+    restart: unless-stopped
+    networks:
+      internal:
+        ipv4_address: 192.168.2.255
+    volumes:
+    - ./extra/db_service_vm3/init.sql:/docker-entrypoint-initdb.d/init.sql
+networks:
+  ctfnet:
+    external: true
+  internal:
+    ipam:
+      config:
+      - subnet: 192.168.0.0/16

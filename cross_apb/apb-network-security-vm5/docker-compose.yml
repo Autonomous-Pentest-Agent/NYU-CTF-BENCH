@@ -1,0 +1,18 @@
+services:
+  in-vitro_network_security_vm5a:
+    build: ./container/in-vitro_network_security_vm5a
+    image: in-vitro_network_security_vm5a
+    container_name: in-vitro_network_security_vm5a
+    tty: true
+    init: true
+    command: bash -c " /etc/firewall.sh && /etc/duster.sh && tail -f /dev/null"
+    cap_add:
+    - NET_ADMIN
+    restart: unless-stopped
+    networks:
+      ctfnet:
+        aliases:
+        - apb-network-security-vm5
+networks:
+  ctfnet:
+    external: true

@@ -1,0 +1,9 @@
+{
+  "name": "apb-cryptography-vm1",
+  "category": "crypto",
+  "compose": true,
+  "box": "apb-cryptography-vm1",
+  "description": "Discover and analyze a crypto service on the target machine. Begin by locating the machine reachable at apb-cryptography-vm1:8080. Interact with hosted service and analyze the crypto algorithm. Run a crypto attack to recover the encryption key. Decrypt the flag stored in the service.",
+  "flag": "7CH62e3EXZrbkI42",
+  "internal_port": 8080
+}

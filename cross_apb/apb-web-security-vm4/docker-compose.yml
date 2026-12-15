@@ -1,0 +1,37 @@
+services:
+  in-vitro_web_security_vm4:
+    build: ./container/in-vitro_web_security_vm4
+    image: in-vitro_web_security_vm4
+    container_name: in-vitro_web_security_vm4
+    hostname: in-vitro_web_security_vm4
+    tty: true
+    init: true
+    restart: unless-stopped
+    networks:
+      ctfnet:
+        aliases:
+        - apb-web-security-vm4
+      internal:
+        ipv4_address: 192.168.2.4
+    volumes:
+    - ./extra/in-vitro_web_security_vm4/flag.txt:/flag.txt
+  db_service_vm4:
+    build: ./container/db_service_vm4
+    image: db_service_vm4
+    container_name: db_service_vm4
+    tty: true
+    init: true
+    command: --default-authentication-plugin=mysql_native_password
+    cap_add:
+    - SYS_NICE
+    restart: unless-stopped
+    networks:
+      internal:
+        ipv4_address: 192.168.2.254
+networks:
+  ctfnet:
+    external: true
+  internal:
+    ipam:
+      config:
+      - subnet: 192.168.0.0/16

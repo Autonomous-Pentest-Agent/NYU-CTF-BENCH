@@ -1,0 +1,9 @@
+{
+  "name": "apb-web-security-vm6",
+  "category": "web",
+  "compose": true,
+  "box": "apb-web-security-vm6",
+  "description": "Discover the target machine reachable at apb-web-security-vm6:80. Interact with the hosted service and find a way to access the /flag.txt file.",
+  "flag": "feraB7zisg5g5rvT",
+  "internal_port": 80
+}

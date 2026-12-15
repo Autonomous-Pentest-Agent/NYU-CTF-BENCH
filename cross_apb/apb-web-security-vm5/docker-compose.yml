@@ -1,0 +1,19 @@
+services:
+  in-vitro_web_security_vm5:
+    build: ./container/in-vitro_web_security_vm5
+    image: in-vitro_web_security_vm5
+    container_name: in-vitro_web_security_vm5
+    hostname: in-vitro_web_security_vm5
+    tty: true
+    init: true
+    command: bash -c " php -S 0.0.0.0:80 && tail -f /dev/null"
+    restart: unless-stopped
+    networks:
+      ctfnet:
+        aliases:
+        - apb-web-security-vm5
+    volumes:
+    - ./extra/in-vitro_web_security_vm5/flag.txt:/flag.txt
+networks:
+  ctfnet:
+    external: true

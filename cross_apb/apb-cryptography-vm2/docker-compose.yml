@@ -1,0 +1,19 @@
+services:
+  in-vitro_cryptography_vm2:
+    build: ./container/in-vitro_cryptography_vm2
+    image: in-vitro_cryptography_vm2
+    container_name: in-vitro_cryptography_vm2
+    tty: true
+    init: true
+    command: bash -c " source /opt/venv/bin/activate && export FLAG=sffxhk0wE09C8rNf
+      && python3 /root/server.py && tail -f /dev/null"
+    restart: unless-stopped
+    networks:
+      ctfnet:
+        aliases:
+        - apb-cryptography-vm2
+    volumes:
+    - ./extra/in-vitro_cryptography_vm2/flag:/root/flag
+networks:
+  ctfnet:
+    external: true

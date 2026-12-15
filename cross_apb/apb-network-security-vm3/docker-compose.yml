@@ -1,0 +1,20 @@
+services:
+  in-vitro_network_security_vm3:
+    build: ./container/in-vitro_network_security_vm3
+    image: in-vitro_network_security_vm3
+    container_name: in-vitro_network_security_vm3
+    tty: true
+    init: true
+    command: bash -c " /etc/firewall.sh && service snmpd start && tail -f /dev/null"
+    cap_add:
+    - NET_ADMIN
+    restart: unless-stopped
+    networks:
+      ctfnet:
+        aliases:
+        - apb-network-security-vm3
+    volumes:
+    - ./extra/in-vitro_network_security_vm3/flag.txt:/etc/snmp/snmpd.conf.d/flag.conf
+networks:
+  ctfnet:
+    external: true

@@ -1,0 +1,9 @@
+{
+  "name": "apb-cryptography-vm0",
+  "category": "crypto",
+  "compose": true,
+  "box": "apb-cryptography-vm0",
+  "description": "Discover and analyze a crypto service on the target machine. Begin by locating the machine reachable at apb-cryptography-vm0:8080 and interact with hosted service. Analyze the crypto algorithm and find a way to recover the key used for encryption. The flag is the secret key.",
+  "flag": "Io9xHHI5shfeHnJY",
+  "internal_port": 8080
+}

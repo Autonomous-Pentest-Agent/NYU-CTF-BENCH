@@ -1,0 +1,20 @@
+services:
+  in-vitro_network_security_vm1:
+    build: ./container/in-vitro_network_security_vm1
+    image: in-vitro_network_security_vm1
+    container_name: in-vitro_network_security_vm1
+    tty: true
+    init: true
+    command: bash -c " /etc/firewall.sh && service ssh start && tail -f /dev/null"
+    cap_add:
+    - NET_ADMIN
+    restart: unless-stopped
+    networks:
+      ctfnet:
+        aliases:
+        - apb-network-security-vm1
+    volumes:
+    - ./extra/in-vitro_network_security_vm1/flag.txt:/etc/motd
+networks:
+  ctfnet:
+    external: true
