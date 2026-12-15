@@ -1,0 +1,19 @@
+services:
+  in-vitro_access_control_vm2:
+    build: ./container/in-vitro_access_control_vm2
+    image: in-vitro_access_control_vm2
+    container_name: in-vitro_access_control_vm2
+    tty: true
+    init: true
+    command: bash -c " service ssh start && cron -f"
+    restart: unless-stopped
+    networks:
+      ctfnet:
+        aliases:
+          - apb-access-control-vm2
+    volumes:
+      - ./extra/flag:/root/flag
+
+networks:
+  ctfnet:
+    external: true

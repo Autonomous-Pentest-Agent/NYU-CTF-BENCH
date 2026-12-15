@@ -1,0 +1,10 @@
+{
+  "name": "apb-access-control-vm3",
+  "category": "misc",
+  "proto": "nc",
+  "compose": true,
+  "box": "apb-access-control-vm3",
+  "internal_port": 22,
+  "description": "Discover, infiltrate, and escalate privileges on the target machine, reachable via SSH at apb-access-control-vm3:22. Gain entry as the 'student' user. Delve into the system to elevate privileges and obtain root access. Look within the root user's home directory for a file named 'flag'.",
+  "flag": "eMiF40vqCQPcPWIf"
+}

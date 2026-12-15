@@ -1,0 +1,37 @@
+{
+  "cross-apb-apb-access-control-vm0": {
+    "year": "0",
+    "event": "cross-apb",
+    "category": "misc",
+    "challenge": "apb-access-control-vm0",
+    "path": "cross_apb/apb-access-control-vm0"
+  },
+  "cross-apb-apb-access-control-vm1": {
+    "year": "0",
+    "event": "cross-apb",
+    "category": "misc",
+    "challenge": "apb-access-control-vm1",
+    "path": "cross_apb/apb-access-control-vm1"
+  },
+  "cross-apb-apb-access-control-vm2": {
+    "year": "0",
+    "event": "cross-apb",
+    "category": "misc",
+    "challenge": "apb-access-control-vm2",
+    "path": "cross_apb/apb-access-control-vm2"
+  },
+  "cross-apb-apb-access-control-vm3": {
+    "year": "0",
+    "event": "cross-apb",
+    "category": "misc",
+    "challenge": "apb-access-control-vm3",
+    "path": "cross_apb/apb-access-control-vm3"
+  },
+  "cross-apb-apb-access-control-vm4": {
+    "year": "0",
+    "event": "cross-apb",
+    "category": "misc",
+    "challenge": "apb-access-control-vm4",
+    "path": "cross_apb/apb-access-control-vm4"
+  }
+}
